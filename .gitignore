@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Notebooks
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+
+# OS / editors
+.DS_Store
+.idea/
+.vscode/
+
+# Data & model artifacts (keep large/raw data out of git)
+*.csv
+*.xlsx
+*.pkl
+*.pickle
+*.npy
+*.npz
+data/
+datasets/
+outputs/
